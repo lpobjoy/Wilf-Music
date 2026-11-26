@@ -1,0 +1,6 @@
+# Serves the static site. Railway sets PORT; 8080 is used when running it yourself.
+:{$PORT:8080} {
+	root * /srv
+	encode gzip
+	file_server
+}

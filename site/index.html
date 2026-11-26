@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wilf's Music Visualiser</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Unbounded:wght@600&display=swap" rel="stylesheet">
+<style>
+:root { --ink: #0e0b1f; --panel: #17132f; --line: #2e2856; --text: #f1ecff; --muted: #a8a2c8; --accent: #ffb347; color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; background: var(--ink); color: var(--text); font-family: "Instrument Sans", "Segoe UI", system-ui, sans-serif; display: flex; flex-direction: column; align-items: center; padding: 48px 16px; gap: 28px; }
+h1 { font-family: "Unbounded", "Arial Black", sans-serif; font-size: clamp(22px, 5vw, 36px); margin: 0; text-align: center; text-wrap: balance; }
+h1 span { color: var(--accent); }
+p { color: var(--muted); margin: 0; max-width: 60ch; text-align: center; line-height: 1.5; }
+.cards { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; width: 100%; max-width: 760px; }
+a.card { flex: 1 1 300px; background: var(--panel); border: 1px solid var(--line); border-top: 4px solid var(--accent); border-radius: 12px; padding: 20px; color: var(--text); text-decoration: none; }
+a.card:hover, a.card:focus-visible { border-color: var(--accent); outline: none; }
+a.card h2 { font-size: 18px; margin: 0 0 8px; }
+a.card p { text-align: left; }
+</style>
+</head>
+<body>
+<h1>Wilf's <span>Music Visualiser</span></h1>
+<p>Make music and watch it. Works best on a laptop or tablet, with the sound on.</p>
+<div class="cards">
+  <a class="card" href="board/">
+    <h2>Loop Board</h2>
+    <p>Build loops, join them with cables through effects, make loops from samples on a timeline, and choose from 52 pictures.</p>
+  </a>
+  <a class="card" href="visualiser/">
+    <h2>Play-along Visualiser</h2>
+    <p>Play notes and drums on your keyboard and see them straight away. Record a loop and play over it.</p>
+  </a>
+</div>
+</body>
+</html>
