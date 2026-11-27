@@ -1,4 +1,4 @@
-# Wilf's Music Visualiser
+# Music Visualiser
 
 Two music toys that run in the browser. No build step and no server code: plain HTML, CSS and JavaScript.
 
