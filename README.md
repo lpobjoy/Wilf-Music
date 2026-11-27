@@ -6,7 +6,7 @@ Three music toys that run in the browser. No build step and no server code: plai
   - `index.html` is the board itself.
   - `pictures.js` holds the pictures.
   - `samples.js` holds the ready-made samples for the timeline.
-- `site/pocket/` is Pocket Loop, the phone version: one small screen, sixteen pads, sixteen sounds and sixteen patterns. It borrows `pictures.js` from the board.
+- `site/pocket/` is Pocket Loop, the phone version: one small screen and sixteen pads. Four groups of sixteen sounds, each group with its own patterns of 1 to 16 bars, scenes chained into a song, a fader with recorded movement, swing, undo and hold-down effects. It borrows `pictures.js` from the board.
 - `site/visualiser/` is the play-along visualiser: keys and drum pads with a simple loop recorder.
 - `site/index.html` is the front page linking to all three.
 
