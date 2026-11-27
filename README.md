@@ -1,13 +1,14 @@
 # Music Visualiser
 
-Two music toys that run in the browser. No build step and no server code: plain HTML, CSS and JavaScript.
+Three music toys that run in the browser. No build step and no server code: plain HTML, CSS and JavaScript.
 
 - `site/board/` is the Loop Board: loops, cables, effects, a timeline that builds loops from samples, and 52 pictures.
   - `index.html` is the board itself.
   - `pictures.js` holds the pictures.
   - `samples.js` holds the ready-made samples for the timeline.
+- `site/pocket/` is Pocket Loop, the phone version: one small screen, sixteen pads, sixteen sounds and sixteen patterns. It borrows `pictures.js` from the board.
 - `site/visualiser/` is the play-along visualiser: keys and drum pads with a simple loop recorder.
-- `site/index.html` is the front page linking to both.
+- `site/index.html` is the front page linking to all three.
 
 ## Run it on your own computer
 
